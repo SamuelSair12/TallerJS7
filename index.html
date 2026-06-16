@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Rick and Morty</title>
+    <link rel="stylesheet" href="css/estiloindex.css">
+</head>
+<body>
+    <header class="cabecera-principal">
+        <h1>Rick and Morty <span>API</span></h1>
+        <p>Listado de personajes consumiendo una API pública</p>
+    </header>
+
+    <section class="contenedor-filtros">
+        <input type="text" id="entrada-busqueda" placeholder="Buscar personaje por nombre...">
+        <select id="seleccion-estado">
+            <option value="">Todos los estados</option>
+            <option value="alive">Alive</option>
+            <option value="dead">Dead</option>
+            <option value="unknown">Unknown</option>
+        </select>
+        <button id="boton-buscar">Buscar</button>
+    </section>
+
+    <main class="contenedor-cuadricula" id="cuadricula-personajes"></main>
+
+    <script src="js/jsforindex.js"></script>
+</body>
+</html>

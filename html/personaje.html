@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Detalle del Personaje</title>
+    <link rel="stylesheet" href="../css/estilopersonajes.css">
+</head>
+<body>
+    <header class="cabecera-principal">
+        <h1>Detalle del personaje</h1>
+        <p>Información completa obtenida desde la API</p>
+        <button onclick="location.href='../index.html'" class="boton-volver">Volver al inicio</button>
+    </header>
+
+    <main class="contenedor-detalle">
+        <div class="tarjeta-detalle" id="contenedor-perfil"></div>
+        
+        <section class="seccion-episodios">
+            <h2 class="titulo-seccion">Episodios donde aparece</h2>
+            <div class="cuadricula-episodios" id="contenedor-episodios"></div>
+        </section>
+    </main>
+
+    <script src="../js/jspersonajes.js"></script>
+</body>
+</html>

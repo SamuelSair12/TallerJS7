@@ -1,0 +1,135 @@
+:root {
+    --fondo-oscuro: #0f172a;
+    --fondo-tarjeta: #1e293b;
+    --verde-neon: #a3e635;
+    --celeste-neon: #06b6d4;
+}
+
+body {
+    background-color: var(--fondo-oscuro);
+    color: white;
+    font-family: sans-serif;
+    margin: 0;
+    padding-bottom: 40px;
+}
+
+.cabecera-principal {
+    background: linear-gradient(90deg, var(--celeste-neon), var(--verde-neon));
+    color: black;
+    text-align: center;
+    padding: 20px;
+}
+
+.boton-volver {
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    background: var(--verde-neon);
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.contenedor-detalle {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.tarjeta-detalle {
+    background: var(--fondo-tarjeta);
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.imagen-detalle {
+    width: 250px;
+    height: 250px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.bloque-info-detalle {
+    flex: 1;
+}
+
+.titulo-nombre-personaje {
+    color: var(--verde-neon);
+    margin-top: 0;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.cuadricula-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    width: 100%;
+}
+
+.caja-info {
+    background: #151f32;
+    padding: 12px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.caja-info span {
+    font-size: 0.75rem;
+    color: #94a3b8;
+    margin-bottom: 4px;
+}
+
+.caja-info strong {
+    color: white;
+    font-size: 0.95rem;
+}
+
+.titulo-seccion {
+    color: var(--verde-neon);
+    margin: 40px 0 20px 0;
+    font-size: 1.5rem;
+}
+
+.cuadricula-episodios {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta-episodio {
+    background: var(--fondo-tarjeta);
+    border-radius: 12px;
+    padding: 20px;
+    font-size: 0.85rem;
+}
+
+.tarjeta-episodio h3 {
+    color: var(--celeste-neon);
+    margin: 0 0 12px 0;
+    font-size: 1.05rem;
+}
+
+.tarjeta-episodio p {
+    margin: 6px 0;
+    color: #94a3b8;
+}
+
+.tarjeta-episodio strong {
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .tarjeta-detalle {
+        flex-direction: column;
+        text-align: center;
+    }
+    .cuadricula-info {
+        grid-template-columns: 1fr;
+    }
+}
